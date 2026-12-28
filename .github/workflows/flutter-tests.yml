@@ -33,7 +33,7 @@ jobs:
           flutter-version: '3.41.6'
 
       - name: Instalar dependências
-        run: flutter pub get --enforce-lockfile
+        run: flutter pub get
 
       - name: Executar os testes unitários
         run: flutter test --no-pub --reporter expanded test/
