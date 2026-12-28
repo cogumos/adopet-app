@@ -7,7 +7,7 @@ O projeto funciona como um **MVP mobile** e também como laboratório de **Quali
 `// explorar. interagir. validar.`
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/e81d24a9-e853-44f5-9850-5115ae0b6388" width="620" alt="Home do AdoPet" />
+  <img src="https://github.com/user-attachments/assets/e81d24a9-e853-44f5-9850-5115ae0b6388" width="620" alt="Apresentação das tecnologias do AdoPet, com Flutter, Dart, Java e Kotlin" />
 </p>
 
 
@@ -23,11 +23,11 @@ O projeto funciona como um **MVP mobile** e também como laboratório de **Quali
 ## >_ telas do app
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/330c1b6b-350c-4c6f-9190-5f82b3ad5609" width="700" alt="Dashboard e Listagem" />
+  <img src="https://github.com/user-attachments/assets/330c1b6b-350c-4c6f-9190-5f82b3ad5609" width="700" alt="Telas de login, cadastro e conta do AdoPet" />
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/1e97fdba-5856-41f3-8db3-a30f7f3e1640" width="700" alt="Detalhes do Pet" />
+  <img src="https://github.com/user-attachments/assets/1e97fdba-5856-41f3-8db3-a30f7f3e1640" width="700" alt="Tela inicial do AdoPet com busca e categorias de animais" />
 </p>
 
 
@@ -55,11 +55,15 @@ O projeto possui testes automatizados voltados tanto à lógica quanto ao compor
 
 A suíte valida regras internas, estado da aplicação, componentes de interface e fluxos importantes do aplicativo.
 
-Execute os testes com:
+A partir da raiz do repositório, execute os testes unitários com:
 
 ```bash
-flutter test
+cd adopet
+flutter test test/
 ```
+
+
+Os 31 testes unitários rodam no [GitHub Actions](https://github.com/cogumos/adopet-app/actions/workflows/flutter-tests.yml). Os 10 testes da pasta `integration_test/` são executados no Android com um aparelho ou emulador.
 
 
 ## >_ escopo atual
